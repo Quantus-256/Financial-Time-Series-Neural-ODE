@@ -32,7 +32,8 @@ dz/dt = f(z, t, θ) to yield the updated hidden state z(t_1). This final
 state is passed through a linear decoder to produce the return prediction.
 
 ## 4. Results
-![Results](results.png)
+<img width="1189" height="989" alt="image" src="https://github.com/user-attachments/assets/f0e8bc2b-4af3-4ac6-acfe-f3a3e2700e41" />
+
 
 | Model | Train MAE | Val MAE |
 |-------|-----------|---------|
