@@ -1,0 +1,7 @@
+torch
+torchdiffeq
+yfinance
+numpy
+matplotlib
+scipy
+jupyter
